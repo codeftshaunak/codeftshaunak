@@ -1,6 +1,6 @@
 # Sagar Dey
 
-Founder of [MirrorCut](https://mirrorcut.ai) and Former Founder & CEO of [HypoMatrix](https://www.hypomatrix.com). Full-stack engineer.
+Entrepreneur and founder. Founder & CEO of [MirrorCut](https://mirrorcut.ai), founder of [HypoMatrix](https://www.hypomatrix.com).
 
 I build products end to end, from the first commit to the launch.
 
@@ -10,11 +10,11 @@ I build products end to end, from the first commit to the launch.
 
 **[MirrorCut](https://mirrorcut.ai)**, an AI video editor for creators and small brands who work from their own recordings.
 You upload your footage and describe the edit; its agent cuts, captions, reframes and adds motion graphics, and every
-change lands on a real timeline for you to keep or undo. Public launch in November 2026.
+change lands on a real timeline for you to keep or undo.
 
 ### Experience
 
-**Founder**, MirrorCut · Oct 2026 – present<br/>
+**Founder & CEO**, MirrorCut · Oct 2026 – present<br/>
 Building an AI video editor, from the agent to the renderer.
 
 **Founder**, HypoMatrix · Jan 2023 – Oct 2026<br/>
